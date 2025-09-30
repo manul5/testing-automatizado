@@ -1,0 +1,15 @@
+{
+  "name": "contact-list-api-tests",
+  "version": "1.0.0",
+  "description": "API tests for the Thinking Tester Contact List API",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}
